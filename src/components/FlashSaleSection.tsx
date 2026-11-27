@@ -15,24 +15,41 @@ const TABS: { key: FlashTab; label: string }[] = [
   { key: "phylion", label: "Pin Phylion" },
 ];
 
+function getSecondsUntilSundayEndVN(): number {
+  const nowUtcMs = Date.now();
+  const vnOffsetMs = 7 * 60 * 60 * 1000;
+  const vnNow = new Date(nowUtcMs + vnOffsetMs);
+  const dayOfWeek = vnNow.getUTCDay(); // 0 = Chủ Nhật, 1 = Thứ 2 ... 6 = Thứ 7
+  const daysUntilSunday = dayOfWeek === 0 ? 0 : 7 - dayOfWeek;
+
+  const endOfSundayVn = Date.UTC(
+    vnNow.getUTCFullYear(),
+    vnNow.getUTCMonth(),
+    vnNow.getUTCDate() + daysUntilSunday,
+    23,
+    59,
+    59
+  );
+  const diffSec = Math.floor((endOfSundayVn - (nowUtcMs + vnOffsetMs)) / 1000);
+  return diffSec > 0 ? diffSec : 7 * 86400;
+}
+
 export function FlashSaleSection() {
   const [activeTab, setActiveTab] = useState<FlashTab>("all");
-  // Stable initial countdown to avoid hydration mismatch; ticks on client
-  const [remainingSeconds, setRemainingSeconds] = useState(
-    2 * 86400 + 11 * 3600 + 42 * 60 + 19
-  );
+  const [remainingSeconds, setRemainingSeconds] = useState<number | null>(null);
 
   useEffect(() => {
-    const timer = setInterval(() => {
-      setRemainingSeconds((prev) => (prev > 1 ? prev - 1 : 2 * 86400 + 11 * 3600));
-    }, 1000);
+    const update = () => setRemainingSeconds(getSecondsUntilSundayEndVN());
+    update();
+    const timer = setInterval(update, 1000);
     return () => clearInterval(timer);
   }, []);
 
-  const days = Math.floor(remainingSeconds / 86400);
-  const hours = Math.floor((remainingSeconds % 86400) / 3600);
-  const minutes = Math.floor((remainingSeconds % 3600) / 60);
-  const seconds = remainingSeconds % 60;
+  const safeSeconds = remainingSeconds ?? 0;
+  const days = Math.floor(safeSeconds / 86400);
+  const hours = Math.floor((safeSeconds % 86400) / 3600);
+  const minutes = Math.floor((safeSeconds % 3600) / 60);
+  const seconds = safeSeconds % 60;
 
   const filteredProducts = useMemo(() => {
     const flashList = PRODUCTS.filter((p) => p.isFlashSale);
@@ -79,7 +96,9 @@ export function FlashSaleSection() {
                   className="flex min-w-[46px] flex-col items-center rounded-lg bg-white px-2 py-1.5 text-navy"
                 >
                   <span className="text-base font-extrabold leading-none">
-                    {String(unit.val).padStart(2, "0")}
+                    {remainingSeconds === null
+                      ? "--"
+                      : String(unit.val).padStart(2, "0")}
                   </span>
                   <span className="mt-0.5 text-[9px] font-bold uppercase text-slate-500">
                     {unit.label}
