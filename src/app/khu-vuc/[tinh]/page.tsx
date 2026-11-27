@@ -93,7 +93,7 @@ export default async function ProvinceSeoPage({
               className="inline-flex items-center gap-2 rounded-full bg-[#0068FF] px-5 py-2.5 text-xs font-bold text-white hover:bg-blue-700"
             >
               <MessageCircle className="h-4 w-4" />
-              Nhắn Zalo kho {seo.name}
+              Nhắn Zalo đại lý {seo.name}
             </a>
             <a
               href={branch.mapUrl}
@@ -109,7 +109,7 @@ export default async function ProvinceSeoPage({
 
         <div className="rounded-xl border border-white/15 bg-white/10 p-4 backdrop-blur-sm lg:col-span-4">
           <div className="text-xs font-extrabold uppercase tracking-wider text-lime-300">
-            Thông tin kho {seo.name}
+            Thông tin đại lý {seo.name}
           </div>
           <p className="mt-2 text-sm font-bold text-white">{branch.address}</p>
           <p className="mt-2 text-xs text-slate-200">
@@ -166,7 +166,7 @@ export default async function ProvinceSeoPage({
               Top bình ắc quy &amp; Pin khuyên dùng tại {seo.name}
             </h2>
             <p className="mt-1 text-sm text-slate-600">
-              Sẵn hàng tại kho {branch.city} — lắp xong thanh toán, thu bình cũ trừ tiền ngay.
+              Sẵn hàng tại đại lý {branch.city} — hỗ trợ giao lắp nhanh, thu đổi bình cũ theo giá thời điểm.
             </p>
           </div>
           <Link

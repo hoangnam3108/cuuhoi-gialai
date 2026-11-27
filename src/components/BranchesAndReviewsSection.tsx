@@ -72,7 +72,7 @@ export function BranchesAndReviewsSection() {
                           Chi nhánh {branch.province}
                         </h3>
                         <div className="text-xs font-semibold text-slate-500">
-                          Kho trung tâm {branch.city}
+                          Đại lý khu vực {branch.city}
                         </div>
                       </div>
                     </div>

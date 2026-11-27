@@ -25,7 +25,7 @@ const WHOLESALE_TIERS = [
     perks: [
       "Chiết khấu giá thợ trực tiếp trên từng mã Passion, Zman, Phylion",
       "Gửi xe khách trong ngày đi toàn bộ huyện Gia Lai, Kon Tum, Phú Yên",
-      "Hỗ trợ đổi bảo hành phồng 7–10 tháng & lỗi NSX 13–20 tháng tại kho tỉnh",
+      "Hỗ trợ đổi bảo hành phồng 7–10 tháng & lỗi NSX 13–20 tháng ngay tại đại lý tỉnh",
     ],
   },
   {
@@ -41,7 +41,7 @@ const WHOLESALE_TIERS = [
     tier: "Đại lý phân phối khu vực",
     qty: "Từ 50+ bộ / tháng",
     perks: [
-      "Chính sách giá gốc nhập kho + thưởng doanh số theo quý/năm",
+      "Chính sách giá gốc nhập sỉ + thưởng doanh số theo quý/năm",
       "Đầy đủ hóa đơn VAT, giấy chứng nhận Cục Đăng Kiểm VN",
       "Ưu tiên nguồn hàng mùa cao điểm tựu trường không lo đứt mã",
     ],
@@ -122,7 +122,7 @@ export default function WholesalePage() {
           Báo giá sỉ Ắc quy Cửu Hội cho Đại lý &amp; Tiệm sửa xe
         </h1>
         <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-200">
-          Nguồn hàng nhập khẩu chính ngạch Passion, Zman và Pin Lithium Phylion sẵn kho tại TP. Pleiku, TP. Kon Tum và TP. Tuy Hòa — chiết khấu cao, đổi bảo hành nhanh tại tỉnh, hỗ trợ thu gom bình cũ giá tốt.
+          Nguồn hàng nhập khẩu chính ngạch Passion, Zman và Pin Lithium Phylion luôn sẵn hàng tại TP. Pleiku, TP. Kon Tum và TP. Tuy Hòa — chiết khấu cao, đổi bảo hành nhanh tại tỉnh, hỗ trợ thu gom bình cũ giá tốt.
         </p>
 
         <div className="mt-5 flex flex-wrap gap-4 text-xs font-semibold text-lime-300">
@@ -175,7 +175,7 @@ export default function WholesalePage() {
                 Đã tiếp nhận đăng ký giá sỉ #{orderCode}
               </h2>
               <p className="mt-1 text-sm text-slate-600">
-                Quản lý kho {branch.province} sẽ gửi bảng giá đại lý chi tiết qua Zalo số <strong>{phone}</strong> trong vòng 15 phút.
+                Phụ trách đại lý {branch.province} sẽ gửi bảng giá sỉ chi tiết qua Zalo số <strong>{phone}</strong> trong vòng 15 phút.
               </p>
               <a
                 href={buildZaloOrderLink(zaloSummary)}
@@ -350,7 +350,7 @@ export default function WholesalePage() {
               Liên hệ trực tiếp Phụ trách Kinh doanh Sỉ
             </h3>
             <p className="mt-1 text-xs leading-relaxed text-slate-600">
-              Cần gửi gấp trong ngày về các huyện Gia Lai, Kon Tum, Phú Yên? Gọi hoặc nhắn Zalo trực tiếp để kiểm kho và chốt giá sỉ ngay.
+              Cần gửi gấp trong ngày về các huyện Gia Lai, Kon Tum, Phú Yên? Gọi hoặc nhắn Zalo trực tiếp để kiểm tra hàng và chốt giá sỉ ngay.
             </p>
             <div className="mt-4 space-y-2.5">
               <a

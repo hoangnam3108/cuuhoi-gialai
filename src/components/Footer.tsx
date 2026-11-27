@@ -190,7 +190,7 @@ export function Footer() {
                       className="inline-flex items-center gap-1.5 font-bold text-white hover:text-lime-400"
                     >
                       <MapPin className="h-3.5 w-3.5 text-cta" />
-                      Kho {branch.province} ({branch.city})
+                      Đại lý {branch.province} ({branch.city})
                     </Link>
                     <a
                       href={`tel:${branch.phoneTel}`}

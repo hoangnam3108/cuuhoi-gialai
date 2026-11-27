@@ -63,7 +63,7 @@ export default function OrderTrackingPage() {
                 : "Bạn chưa có đơn hàng nào được lưu trên thiết bị này"}
             </h2>
             <p className="mt-1.5 text-sm text-slate-600">
-              Nếu bạn đã đặt qua điện thoại hoặc thiết bị khác, hãy nhắn Zalo kèm SĐT để nhân viên kho kiểm tra lịch lắp đặt ngay.
+              Nếu bạn đã đặt qua điện thoại hoặc thiết bị khác, hãy nhắn Zalo kèm SĐT để nhân viên đại lý kiểm tra lịch giao lắp ngay.
             </p>
             <div className="mt-5 flex flex-wrap justify-center gap-3">
               <a

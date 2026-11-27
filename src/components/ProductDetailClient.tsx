@@ -121,7 +121,7 @@ export function ProductDetailClient({ product }: ProductDetailClientProps) {
             <li className="flex items-start gap-2">
               <ShieldCheck className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0B3B70]" />
               <span>
-                Đổi bảo hành trực tiếp tại 3 kho Gia Lai, Kon Tum, Phú Yên.
+                Đổi bảo hành trực tiếp tại 3 đại lý Gia Lai, Kon Tum, Phú Yên.
               </span>
             </li>
           </ul>
@@ -187,7 +187,7 @@ export function ProductDetailClient({ product }: ProductDetailClientProps) {
                 Liên hệ báo giá theo thời điểm
               </div>
               <p className="mt-1 text-xs text-slate-600">
-                Tổng đại lý phân phối cho cửa hàng &amp; tiệm sửa xe tại Gia Lai, Kon Tum, Phú Yên — nhắn Zalo hoặc chọn số lượng gửi yêu cầu để nhận báo giá trực tiếp từ kho {branch.province}.
+                Tổng đại lý phân phối cho cửa hàng &amp; tiệm sửa xe tại Gia Lai, Kon Tum, Phú Yên — nhắn Zalo hoặc chọn số lượng gửi yêu cầu để nhận báo giá trực tiếp từ đại lý {branch.province}.
               </p>
               {hasTradeIn && (
                 <div className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-lime-100 px-3 py-1 text-xs font-bold text-lime-800">
@@ -370,7 +370,7 @@ export function ProductDetailClient({ product }: ProductDetailClientProps) {
               className="inline-flex items-center justify-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2.5 text-xs font-bold text-slate-700 transition hover:bg-slate-100 tabular-nums"
             >
               <Phone className="h-4 w-4 text-cta" />
-              Gọi kho {branch.province}: {branch.phone}
+              Gọi đại lý {branch.province}: {branch.phone}
             </a>
           </div>
 

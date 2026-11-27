@@ -280,7 +280,7 @@ export function HeroFinder() {
                   href="/danh-muc/tat-ca"
                   className="hidden shrink-0 text-xs font-semibold text-slate-300 hover:text-white sm:inline"
                 >
-                  Xem toàn bộ kho →
+                  Xem tất cả sản phẩm →
                 </Link>
               </div>
 
@@ -367,7 +367,7 @@ export function HeroFinder() {
               </h2>
 
               <p className="mt-2 text-xs leading-relaxed text-slate-600">
-                Thu hồi bình cũ giá tốt theo thời điểm. Chính sách <strong className="text-cta">giá sỉ trực tiếp từ kho</strong> cho cửa hàng xe điện &amp; tiệm sửa xe, hỗ trợ đổi bảo hành nhanh ngay tại tỉnh.
+                Thu hồi bình cũ giá tốt theo thời điểm. Chính sách <strong className="text-cta">giá sỉ trực tiếp từ đại lý</strong> cho cửa hàng xe điện &amp; tiệm sửa xe, hỗ trợ đổi bảo hành nhanh ngay tại tỉnh.
               </p>
 
               <ul className="mt-4 space-y-2 text-xs font-medium text-slate-700">

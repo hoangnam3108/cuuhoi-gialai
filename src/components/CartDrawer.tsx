@@ -260,7 +260,7 @@ export function CartDrawer() {
                   </span>
                 </div>
                 <p>
-                  Báo giá sỉ/lẻ sẽ được kho {branch.province} xác nhận trực tiếp theo thời điểm qua SĐT / Zalo.
+                  Báo giá sỉ/lẻ sẽ được đại lý {branch.province} xác nhận trực tiếp theo thời điểm qua SĐT / Zalo.
                 </p>
               </div>
             )}

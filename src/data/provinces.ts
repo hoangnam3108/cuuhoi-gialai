@@ -24,7 +24,7 @@ export const PROVINCE_SEO_DATA: Record<ProvinceKey, ProvinceSeoData> = {
       "Đại lý chính thức Ắc quy Cửu Hội tại Gia Lai (Passion, Zman, Pin Lithium Phylion). Giao lắp tận nơi TP. Pleiku, Chư Sê, An Khê, Ayun Pa. Thu bình cũ đổi mới, bảo hành phồng 7-10 tháng.",
     heroTitle: "Ắc quy Cửu Hội chính hãng tại Gia Lai",
     heroSubtitle:
-      "Kho phân phối trực tiếp tại TP. Pleiku — lắp đặt tận nhà trong 30–60 phút, gửi xe khách trong ngày đi toàn tỉnh Gia Lai. Chuyên tư vấn dòng tải khỏe leo dốc phố núi.",
+      "Đại lý phân phối trực tiếp tại TP. Pleiku — hỗ trợ giao lắp nhanh, gửi xe khách trong ngày đi toàn tỉnh Gia Lai. Chuyên tư vấn dòng tải khỏe leo dốc phố núi.",
     districts: [
       "TP. Pleiku",
       "TX. An Khê",
@@ -56,7 +56,7 @@ export const PROVINCE_SEO_DATA: Record<ProvinceKey, ProvinceSeoData> = {
     localFaq: [
       {
         q: "Ở các huyện như Chư Sê, An Khê, Đức Cơ có giao hàng trong ngày không?",
-        a: "Có. Kho TP. Pleiku gửi hàng theo các tuyến xe khách quen hoặc giao tận nơi cho đơn đại lý trong ngày. Mọi bộ bình đều được đo áp từng viên và dán tem bảo hành Cửu Hội trước khi đóng gói.",
+        a: "Có. Đại lý TP. Pleiku gửi hàng theo các tuyến xe khách quen hoặc giao tận nơi cho đơn cửa hàng trong ngày. Mọi bộ bình đều được đo áp từng viên và dán tem bảo hành Cửu Hội trước khi đóng gói.",
       },
       {
         q: "Xe máy điện đi đường dốc Pleiku nên thay bình nào bền bỉ?",
@@ -96,7 +96,7 @@ export const PROVINCE_SEO_DATA: Record<ProvinceKey, ProvinceSeoData> = {
     shippingHighlights: [
       "Kỹ thuật viên hỗ trợ thay bình, vệ sinh cọc nối chống mô-ve tận nơi tại TP. Kon Tum.",
       "Kiểm tra bộ sạc miễn phí tránh tình trạng sạc quá áp gây phồng bình mới.",
-      "Chiết khấu đại lý và hỗ trợ đổi bảo hành nhanh ngay tại kho Kon Tum không cần chờ gửi đi xa.",
+      "Chiết khấu đại lý và hỗ trợ đổi bảo hành nhanh ngay tại Kon Tum không cần chờ gửi đi xa.",
     ],
     localFaq: [
       {
@@ -117,7 +117,7 @@ export const PROVINCE_SEO_DATA: Record<ProvinceKey, ProvinceSeoData> = {
       "Đại lý chính thức Ắc quy Cửu Hội tại Phú Yên (TP. Tuy Hòa, Đông Hòa, Sông Cầu, Tuy An, Phú Hòa). Cung cấp Passion, Zman, Pin Lithium Phylion chống nóng phồng, đổi bình cũ giá cao.",
     heroTitle: "Ắc quy Cửu Hội chính hãng tại Phú Yên",
     heroSubtitle:
-      "Kho hàng sẵn đủ mã tại TP. Tuy Hòa — lắp đặt tận nơi 30–45 phút nội thành, gửi nhanh dọc QL1A đi Sông Cầu, Tuy An, Đông Hòa, Tây Hòa, Sơn Hòa.",
+      "Đại lý sẵn đủ mã tại TP. Tuy Hòa — hỗ trợ giao lắp nhanh nội thành, gửi nhanh dọc QL1A đi Sông Cầu, Tuy An, Đông Hòa, Tây Hòa, Sơn Hòa.",
     districts: [
       "TP. Tuy Hòa",
       "TX. Đông Hòa",

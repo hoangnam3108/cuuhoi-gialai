@@ -181,7 +181,7 @@ export const ARTICLES: Article[] = [
       {
         heading: "3. Lời khuyên khi chọn mua Pin Lithium cho xe điện",
         paragraphs: [
-          "Hãy luôn chọn Pin Lithium nguyên khối có chứng nhận Cục Đăng Kiểm VN và phân phối chính hãng như Phylion (PSG) thay vì pin đóng thủ công không rõ nguồn gốc cell. Bạn có thể ghé 3 điểm kho Gia Lai, Kon Tum, Phú Yên để xem trực tiếp sản phẩm và nhận tư vấn lắp đặt an toàn.",
+          "Hãy luôn chọn Pin Lithium nguyên khối có chứng nhận Cục Đăng Kiểm VN và phân phối chính hãng như Phylion (PSG) thay vì pin đóng thủ công không rõ nguồn gốc cell. Bạn có thể ghé 3 đại lý Gia Lai, Kon Tum, Phú Yên để xem trực tiếp sản phẩm và nhận tư vấn lắp đặt an toàn.",
         ],
       },
     ],

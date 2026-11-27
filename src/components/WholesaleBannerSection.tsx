@@ -19,7 +19,7 @@ export function WholesaleBannerSection() {
               Cần nguồn Ắc quy Passion, Zman, Pin Phylion giá sỉ ổn định?
             </h2>
             <p className="mt-1.5 text-sm text-slate-200">
-              Chính sách chiết khấu theo bậc số lượng, gửi xe khách trong ngày đi mọi huyện, đổi bảo hành phồng 7–10 tháng trực tiếp ngay tại kho khu vực.
+              Chính sách chiết khấu theo bậc số lượng, gửi xe khách trong ngày đi mọi huyện, đổi bảo hành phồng 7–10 tháng trực tiếp ngay tại đại lý khu vực.
             </p>
           </div>
 

@@ -224,7 +224,7 @@ export default function CheckoutPage() {
               Đặt hàng thành công!
             </h1>
             <p className="mt-1 text-sm text-slate-600">
-              Kho Cửu Hội <strong>{completedBranch.province}</strong> đã tiếp nhận yêu cầu của bạn và sẽ liên hệ xác nhận trong ít phút.
+              Đại lý Cửu Hội <strong>{completedBranch.province}</strong> đã tiếp nhận yêu cầu của bạn và sẽ liên hệ xác nhận trong ít phút.
             </p>
 
             <div className="mt-4 inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-4 py-2">
@@ -375,7 +375,7 @@ export default function CheckoutPage() {
             {/* Province selector buttons */}
             <div className="mt-3">
               <label className="block text-xs font-bold text-slate-700">
-                Chọn tỉnh / điểm kho phụ trách *
+                Chọn tỉnh / đại lý phụ trách *
               </label>
               <div className="mt-2 grid grid-cols-3 gap-2">
                 {AGENCY_CONFIG.branches.map((b) => (
@@ -395,7 +395,7 @@ export default function CheckoutPage() {
                 ))}
               </div>
               <p className="mt-2 text-xs text-slate-500">
-                Kho phụ trách: <strong>{branch.city}</strong> · {branch.installTime}
+                Đại lý phụ trách: <strong>{branch.city}</strong> · {branch.installTime}
               </p>
             </div>
 
@@ -722,7 +722,7 @@ export default function CheckoutPage() {
                     <span className="text-cta">Báo giá theo thời điểm</span>
                   </div>
                   <p className="text-xs text-slate-500">
-                    Kho {branch.province} sẽ liên hệ báo giá sỉ/lẻ chính xác ngay khi nhận đơn.
+                    Đại lý {branch.province} sẽ liên hệ báo giá sỉ/lẻ chính xác ngay khi nhận đơn.
                   </p>
                 </>
               )}
@@ -747,7 +747,7 @@ export default function CheckoutPage() {
             </button>
 
             <p className="mt-3 text-center text-[11px] text-slate-500">
-              Hoàn tất sẽ hiện mã đơn và nút gửi thẳng qua Zalo kho {branch.province}.
+              Hoàn tất sẽ hiện mã đơn và nút gửi thẳng qua Zalo đại lý {branch.province}.
             </p>
           </div>
         </div>

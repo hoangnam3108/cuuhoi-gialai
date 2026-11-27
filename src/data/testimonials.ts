@@ -47,7 +47,7 @@ export const TESTIMONIALS: Testimonial[] = [
     rating: 5,
     productUsed: "Passion 6036.2AH & Ắc quy Zman",
     quote:
-      "Mùa tựu trường nhu cầu thay bình ở TP. Kon Tum và Đăk Hà tăng mạnh, kho giao hàng đúng hẹn, đủ mã từ bình phổ thông Zman đến Graphene King đi xa. Khách chạy hơn 2 năm quay lại vẫn khen bình giữ điện tốt.",
+      "Mùa tựu trường nhu cầu thay bình ở TP. Kon Tum và Đăk Hà tăng mạnh, đại lý giao hàng đúng hẹn, đủ mã từ bình phổ thông Zman đến Graphene King đi xa. Khách chạy hơn 2 năm quay lại vẫn khen bình giữ điện tốt.",
     bgTone: "bg-amber-50/80 border-amber-200/80",
   },
   {
