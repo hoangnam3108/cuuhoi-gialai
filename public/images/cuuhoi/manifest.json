@@ -1,0 +1,268 @@
+{
+  "syncedAt": "2026-11-27T12:35:46.081Z",
+  "total": 52,
+  "success": 52,
+  "failed": 0,
+  "files": [
+    {
+      "file": "favicon-cuu-hoi.png",
+      "ok": true,
+      "size": 4397
+    },
+    {
+      "file": "logo-cuu-hoi.png",
+      "ok": true,
+      "size": 12636
+    },
+    {
+      "file": "logo-cuu-hoi-moi.png",
+      "ok": true,
+      "size": 100319
+    },
+    {
+      "file": "banner-passion-main.png",
+      "ok": true,
+      "size": 442829
+    },
+    {
+      "file": "logo-passion.png",
+      "ok": true,
+      "size": 157580
+    },
+    {
+      "file": "media-vtv.jpg",
+      "ok": true,
+      "size": 182379
+    },
+    {
+      "file": "media-phylion-event.jpg",
+      "ok": true,
+      "size": 107830
+    },
+    {
+      "file": "media-phylion-ceremony.jpg",
+      "ok": true,
+      "size": 169510
+    },
+    {
+      "file": "trust-phylion-factory.jpg",
+      "ok": true,
+      "size": 174066
+    },
+    {
+      "file": "trust-abs-plastic.jpg",
+      "ok": true,
+      "size": 202045
+    },
+    {
+      "file": "trust-robot-line.jpg",
+      "ok": true,
+      "size": 760448
+    },
+    {
+      "file": "banner-bo-passion.png",
+      "ok": true,
+      "size": 1795483
+    },
+    {
+      "file": "passion-4822-3ah-1.jpg",
+      "ok": true,
+      "size": 192918
+    },
+    {
+      "file": "trust-dang-kiem.jpg",
+      "ok": true,
+      "size": 402002
+    },
+    {
+      "file": "passion-4822-3ah-3.jpg",
+      "ok": true,
+      "size": 192164
+    },
+    {
+      "file": "passion-4822-3ah-2.jpg",
+      "ok": true,
+      "size": 173872
+    },
+    {
+      "file": "passion-6024ah-1.jpg",
+      "ok": true,
+      "size": 233365
+    },
+    {
+      "file": "passion-6024ah-2.jpg",
+      "ok": true,
+      "size": 204009
+    },
+    {
+      "file": "passion-6024ah-3.jpg",
+      "ok": true,
+      "size": 202655
+    },
+    {
+      "file": "passion-6036-2ah-1.jpg",
+      "ok": true,
+      "size": 208067
+    },
+    {
+      "file": "passion-6036-2ah-3.jpg",
+      "ok": true,
+      "size": 218654
+    },
+    {
+      "file": "passion-6036-2ah-2.jpg",
+      "ok": true,
+      "size": 233056
+    },
+    {
+      "file": "passion-4814ah-1.jpg",
+      "ok": true,
+      "size": 163460
+    },
+    {
+      "file": "passion-4814ah-2.jpg",
+      "ok": true,
+      "size": 202838
+    },
+    {
+      "file": "passion-4814ah-3.jpg",
+      "ok": true,
+      "size": 185291
+    },
+    {
+      "file": "phylion-4812d-1.jpg",
+      "ok": true,
+      "size": 199513
+    },
+    {
+      "file": "phylion-4812e-1.jpg",
+      "ok": true,
+      "size": 211439
+    },
+    {
+      "file": "phylion-4812e-2.jpg",
+      "ok": true,
+      "size": 192709
+    },
+    {
+      "file": "phylion-4812d-2.jpg",
+      "ok": true,
+      "size": 207689
+    },
+    {
+      "file": "phylion-4820c-2.jpg",
+      "ok": true,
+      "size": 161456
+    },
+    {
+      "file": "phylion-4820c-1.jpg",
+      "ok": true,
+      "size": 183363
+    },
+    {
+      "file": "phylion-4824-1.png",
+      "ok": true,
+      "size": 821981
+    },
+    {
+      "file": "phylion-6030-1.png",
+      "ok": true,
+      "size": 670492
+    },
+    {
+      "file": "phylion-6425-1.jpg",
+      "ok": true,
+      "size": 214525
+    },
+    {
+      "file": "phylion-4824-2.png",
+      "ok": true,
+      "size": 763511
+    },
+    {
+      "file": "phylion-6425-2.jpg",
+      "ok": true,
+      "size": 200473
+    },
+    {
+      "file": "phylion-7224-1.png",
+      "ok": true,
+      "size": 910814
+    },
+    {
+      "file": "phylion-7625-1.jpg",
+      "ok": true,
+      "size": 190724
+    },
+    {
+      "file": "zman-4812ah-2.jpg",
+      "ok": true,
+      "size": 170755
+    },
+    {
+      "file": "phylion-7625-2.jpg",
+      "ok": true,
+      "size": 240627
+    },
+    {
+      "file": "phylion-7224-2.png",
+      "ok": true,
+      "size": 972622
+    },
+    {
+      "file": "zman-4812ah-1.jpg",
+      "ok": true,
+      "size": 166004
+    },
+    {
+      "file": "zman-4820ah-1.jpg",
+      "ok": true,
+      "size": 168475
+    },
+    {
+      "file": "zman-4820ah-2.jpg",
+      "ok": true,
+      "size": 176869
+    },
+    {
+      "file": "blog-6024-vs-6036.jpg",
+      "ok": true,
+      "size": 56296
+    },
+    {
+      "file": "blog-4814-xe-nao.jpg",
+      "ok": true,
+      "size": 65692
+    },
+    {
+      "file": "zman-39ah-1.jpg",
+      "ok": true,
+      "size": 186532
+    },
+    {
+      "file": "zman-32ah-1.jpg",
+      "ok": true,
+      "size": 186622
+    },
+    {
+      "file": "blog-mui-khet.jpg",
+      "ok": true,
+      "size": 287110
+    },
+    {
+      "file": "blog-bms-phylion.jpg",
+      "ok": true,
+      "size": 342893
+    },
+    {
+      "file": "blog-nang-cap-lithium.jpg",
+      "ok": true,
+      "size": 270531
+    },
+    {
+      "file": "blog-nhanh-het-pin.jpg",
+      "ok": true,
+      "size": 287410
+    }
+  ]
+}
