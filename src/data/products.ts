@@ -632,7 +632,7 @@ export const PRODUCTS: Product[] = [
       "Chỉ nặng 9.4kg nhưng cho dung lượng thực 24Ah — xe nhẹ, bốc và ít hao mòn lốp/phanh.",
       "Tích hợp BMS thông minh chống quá sạc, quá xả, đoản mạch và quá nhiệt.",
       "Thiết kế khối đứng 184×156×265mm vừa gọn hộc bình nhiều dòng xe máy điện 48V.",
-      "Thu đổi bộ bình chì cũ trừ ngay 450.000 ₫ vào hóa đơn lắp mới.",
+      "Hỗ trợ thu đổi bộ bình chì cũ trừ trực tiếp theo giá thu hồi thời điểm.",
     ],
     compatibleVehicles: [
       "Xe máy điện 48V nâng cấp Pin Lithium (Yadea, DKBike, Pega, Tailg, JVCeco)",

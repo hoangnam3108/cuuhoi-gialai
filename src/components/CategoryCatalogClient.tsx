@@ -4,6 +4,7 @@ import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import { SlidersHorizontal, RotateCcw, Search } from "lucide-react";
 import { Product, ProductBrand, VehicleGroup, VoltageSystem } from "@/data/products";
+import { AGENCY_CONFIG } from "@/config/agency";
 import { ProductCard } from "./ProductCard";
 
 interface CategoryCatalogClientProps {
@@ -15,10 +16,11 @@ export function CategoryCatalogClient({
   initialProducts,
   initialQuery = "",
 }: CategoryCatalogClientProps) {
+  const showPrice = AGENCY_CONFIG.pricingMode === "show_price";
   const [brandFilter, setBrandFilter] = useState<ProductBrand | "all">("all");
   const [vehicleFilter, setVehicleFilter] = useState<VehicleGroup | "all">("all");
   const [voltageFilter, setVoltageFilter] = useState<VoltageSystem | "all">("all");
-  const [sortBy, setSortBy] = useState<"featured" | "price-asc" | "price-desc">("featured");
+  const [sortBy, setSortBy] = useState<"featured" | "price-asc" | "price-desc" | "name-asc">("featured");
   const [keyword, setKeyword] = useState(initialQuery);
 
   const filtered = useMemo(() => {
@@ -49,6 +51,9 @@ export function CategoryCatalogClient({
     }
     if (sortBy === "price-desc") {
       return [...list].sort((a, b) => b.packPrice - a.packPrice);
+    }
+    if (sortBy === "name-asc") {
+      return [...list].sort((a, b) => a.shortName.localeCompare(b.shortName, "vi"));
     }
     return [...list].sort(
       (a, b) => Number(Boolean(b.isBestSeller)) - Number(Boolean(a.isBestSeller))
@@ -95,13 +100,24 @@ export function CategoryCatalogClient({
               aria-label="Sắp xếp sản phẩm"
               value={sortBy}
               onChange={(e) =>
-                setSortBy(e.target.value as "featured" | "price-asc" | "price-desc")
+                setSortBy(
+                  e.target.value as
+                    | "featured"
+                    | "price-asc"
+                    | "price-desc"
+                    | "name-asc"
+                )
               }
               className="rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 focus:border-[#0B3B70] focus:outline-none"
             >
               <option value="featured">Sắp xếp: Phổ biến</option>
-              <option value="price-asc">Giá: Thấp đến cao</option>
-              <option value="price-desc">Giá: Cao đến thấp</option>
+              <option value="name-asc">Tên sản phẩm: A → Z</option>
+              {showPrice && (
+                <>
+                  <option value="price-asc">Giá: Thấp đến cao</option>
+                  <option value="price-desc">Giá: Cao đến thấp</option>
+                </>
+              )}
             </select>
 
             {hasFilters && (

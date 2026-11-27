@@ -33,8 +33,8 @@ const COMPARISON_ROWS = [
   },
   {
     criteria: "Chi phí đầu tư ban đầu",
-    passion: "Tiết kiệm (từ 1.39 – 2.85 triệu/bộ chưa trừ bình cũ)",
-    phylion: "Cao hơn ban đầu (từ 4.45 triệu), tối ưu chi phí dài hạn",
+    passion: "Tiết kiệm chi phí đầu tư ban đầu, dễ thay thế tại mọi cửa hàng",
+    phylion: "Đầu tư ban đầu cao hơn, tối ưu chi phí dài hạn 3–7 năm",
   },
   {
     criteria: "Nhu cầu phù hợp",

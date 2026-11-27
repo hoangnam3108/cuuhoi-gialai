@@ -320,7 +320,7 @@ export function HeroFinder() {
                         <div className="text-xs font-extrabold text-cta tabular-nums">
                           {AGENCY_CONFIG.pricingMode === "show_price"
                             ? formatVnd(product.packPrice)
-                            : "Liên hệ giá"}
+                            : "Liên hệ báo giá"}
                         </div>
                         <div className="text-[10px] text-slate-500">
                           {product.packCount > 1
@@ -367,7 +367,7 @@ export function HeroFinder() {
               </h2>
 
               <p className="mt-2 text-xs leading-relaxed text-slate-600">
-                Trừ thẳng tới <strong className="text-cta tabular-nums">750.000 ₫/bộ</strong> khi đổi bình cũ tại nhà. Chính sách giá sỉ xưởng, hỗ trợ bảo hành đổi mới nhanh ngay tại kho khu vực.
+                Thu hồi bình cũ giá tốt theo thời điểm. Chính sách <strong className="text-cta">giá sỉ trực tiếp từ kho</strong> cho cửa hàng xe điện &amp; tiệm sửa xe, hỗ trợ đổi bảo hành nhanh ngay tại tỉnh.
               </p>
 
               <ul className="mt-4 space-y-2 text-xs font-medium text-slate-700">
@@ -404,21 +404,21 @@ export function HeroFinder() {
             </div>
           </div>
 
-          {/* Bottom Compact Orange Strip Card (TheBookland "Thư viện tiết kiệm" cadence) */}
+          {/* Bottom Compact Orange Strip Card */}
           <Link
-            href="/dat-hang"
+            href="/bao-gia-si"
             className="group flex items-center justify-between gap-3 rounded-2xl bg-gradient-to-r from-cta to-orange-500 px-5 py-4 text-white shadow-sm transition hover:brightness-105"
           >
             <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/15 text-lg font-extrabold tabular-nums">
-                -20%
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/15 text-sm font-extrabold">
+                GIÁ SỈ
               </div>
               <div>
                 <div className="text-sm font-extrabold leading-tight">
-                  Thay trọn bộ + Đổi bình cũ
+                  Phân phối sỉ Cửa hàng &amp; Thợ 3 tỉnh
                 </div>
                 <div className="mt-0.5 text-xs text-orange-100">
-                  Lắp tận nơi 30–60 phút · Bảo hành đổi phồng 7–10T
+                  Báo giá theo thời điểm · Bảo hành đổi phồng 7–10T
                 </div>
               </div>
             </div>

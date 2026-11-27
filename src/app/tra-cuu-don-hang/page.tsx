@@ -138,14 +138,18 @@ export default function OrderTrackingPage() {
                             {item.tradeIn ? " (Đổi bình cũ)" : ""}
                           </span>
                           <span className="font-bold text-cta tabular-nums">
-                            {formatVnd(item.lineTotal)}
+                            {item.lineTotal > 0
+                              ? formatVnd(item.lineTotal)
+                              : "Theo báo giá"}
                           </span>
                         </div>
                       ))}
                       <div className="mt-2 flex justify-between border-t border-slate-200 pt-2 text-sm font-extrabold text-navy">
                         <span>Tổng thanh toán</span>
                         <span className="text-cta tabular-nums">
-                          {formatVnd(order.grandTotal)}
+                          {order.grandTotal > 0
+                            ? formatVnd(order.grandTotal)
+                            : "Theo báo giá xác nhận"}
                         </span>
                       </div>
                     </div>

@@ -21,6 +21,7 @@ export function ProductCard({
   darkSurface = false,
 }: ProductCardProps) {
   const { addToCart } = useStore();
+  const showPrice = AGENCY_CONFIG.pricingMode === "show_price";
   const displayPrice = product.packPrice;
   const originalPrice = product.packOriginalPrice;
   const discount = calcDiscountPercent(displayPrice, originalPrice);
@@ -56,9 +57,9 @@ export function ProductCard({
           </span>
         </div>
 
-        {/* Top-right badge: discount pill on mobile, warranty badge on sm+ */}
+        {/* Top-right badge */}
         <div className="pointer-events-none absolute right-1.5 top-1.5 sm:right-2 sm:top-2">
-          {discount > 0 && (
+          {showPrice && discount > 0 && (
             <span className="inline-flex items-center rounded-md bg-cta px-1.5 py-0.5 text-[9px] font-extrabold text-white tabular-nums sm:hidden">
               -{discount}%
             </span>
@@ -77,7 +78,11 @@ export function ProductCard({
       </Link>
 
       {/* Info Zone */}
-      <div className={`flex flex-1 flex-col ${compact ? "p-2.5 sm:p-3" : "p-2.5 sm:p-3.5"}`}>
+      <div
+        className={`flex flex-1 flex-col ${
+          compact ? "p-2.5 sm:p-3" : "p-2.5 sm:p-3.5"
+        }`}
+      >
         <div className="mb-1 flex items-center justify-between gap-1 text-[10px] sm:text-[11px]">
           <span className="truncate font-bold uppercase tracking-wide text-[#0B3B70]">
             {product.brandLabel} · {product.voltageSystem}
@@ -87,7 +92,7 @@ export function ProductCard({
           </span>
         </div>
 
-        {/* Always show shortName with exact model code clearly visible on mobile, full title on sm+ */}
+        {/* Model code always visible even on narrow mobile */}
         <Link
           href={`/san-pham/${product.slug}`}
           className="line-clamp-2 min-h-[2.25rem] text-xs font-extrabold leading-snug text-slate-900 transition-colors hover:text-[#0B3B70] sm:min-h-[2.5rem] sm:text-sm"
@@ -96,7 +101,7 @@ export function ProductCard({
           <span className="hidden sm:inline">{product.name}</span>
         </Link>
 
-        {/* Warranty tag visible on mobile cleanly inside card body */}
+        {/* Warranty tag on mobile */}
         <div className="mt-1 sm:hidden">
           <span className="inline-block rounded bg-lime-100 px-1.5 py-0.5 text-[9px] font-bold text-lime-800">
             {product.warrantyBadge}
@@ -107,13 +112,15 @@ export function ProductCard({
         <div className="mt-1.5 flex items-center gap-1 text-[10px] font-semibold text-lime-700 sm:text-[11px]">
           <RefreshCw className="h-3 w-3 shrink-0" />
           <span className="truncate tabular-nums">
-            Đổi cũ -{formatVnd(product.tradeInPerPack).replace(" ₫", "₫")}
+            {showPrice
+              ? `Đổi cũ -${formatVnd(product.tradeInPerPack).replace(" ₫", "₫")}`
+              : "Hỗ trợ thu đổi bình cũ"}
           </span>
         </div>
 
-        {/* Bottom Price & Add to cart */}
+        {/* Bottom Price / Contact & Add to quote cart */}
         <div className="mt-auto flex items-end justify-between gap-1.5 pt-2.5 sm:gap-2 sm:pt-3">
-          {AGENCY_CONFIG.pricingMode === "show_price" ? (
+          {showPrice ? (
             <div className="min-w-0">
               <div className="hidden text-[10px] font-medium text-slate-500 sm:block">
                 {product.packCount > 1
@@ -135,21 +142,27 @@ export function ProductCard({
               </div>
             </div>
           ) : (
-            <div>
-              <div className="text-xs font-bold text-cta sm:text-sm">Liên hệ giá</div>
-              <div className="text-[10px] text-slate-500">Lắp tận nơi</div>
+            <div className="min-w-0">
+              <div className="whitespace-nowrap text-xs font-extrabold leading-tight text-cta sm:text-sm">
+                Liên hệ báo giá
+              </div>
+              <div className="mt-0.5 truncate text-[10px] font-medium text-slate-500 sm:text-[11px]">
+                Giá sỉ đại lý · Theo thời điểm
+              </div>
             </div>
           )}
 
           <button
             type="button"
             onClick={() => addToCart(product.id, "pack", 1, false)}
-            aria-label={`Thêm ${product.shortName} vào giỏ hàng`}
-            title="Thêm trọn bộ vào giỏ"
+            aria-label={`Thêm ${product.shortName} vào giỏ báo giá`}
+            title={showPrice ? "Thêm trọn bộ vào giỏ" : "Thêm vào danh sách báo giá"}
             className="flex h-8 w-8 shrink-0 items-center justify-center gap-1.5 rounded-full bg-navy text-xs font-semibold text-white transition-all hover:bg-cta active:scale-95 sm:h-9 sm:w-auto sm:px-3"
           >
             <ShoppingBag className="h-3.5 w-3.5" />
-            <span className="hidden sm:inline">Thêm giỏ</span>
+            <span className="hidden sm:inline">
+              {showPrice ? "Thêm giỏ" : "Báo giá"}
+            </span>
           </button>
         </div>
       </div>

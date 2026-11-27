@@ -256,7 +256,7 @@ export const ARTICLES: Article[] = [
       {
         heading: "2. Khi nào Ắc quy axit-chì Passion vẫn là lựa chọn tối ưu hơn?",
         paragraphs: [
-          "Nếu bạn ưu tiên chi phí đầu tư ban đầu thấp (chỉ từ 1.39 – 2.85 triệu/bộ chưa trừ bình cũ), có chỗ cắm sạc trực tiếp dưới sân nhà và nhu cầu đi 15–45 km/ngày, thì Ắc quy Passion Black Gold hoặc Graphene King vẫn là lựa chọn cực kỳ kinh tế, dễ thay thế và bảo hành phồng rõ ràng 7–10 tháng.",
+          "Nếu bạn ưu tiên chi phí đầu tư ban đầu tiết kiệm, có chỗ cắm sạc trực tiếp dưới sân nhà và nhu cầu đi 15–45 km/ngày, thì Ắc quy Passion Black Gold hoặc Graphene King vẫn là lựa chọn kinh tế, dễ thay thế và bảo hành phồng rõ ràng 7–10 tháng.",
         ],
       },
       {

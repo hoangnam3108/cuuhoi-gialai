@@ -13,7 +13,7 @@ import {
   MapPin,
 } from "lucide-react";
 import { useStore } from "@/context/StoreContext";
-import { getBranchById } from "@/config/agency";
+import { AGENCY_CONFIG, getBranchById } from "@/config/agency";
 import { formatVnd } from "@/lib/format";
 import { ProductImage } from "./ProductImage";
 
@@ -30,6 +30,7 @@ export function CartDrawer() {
   } = useStore();
 
   const branch = getBranchById(province);
+  const showPrice = AGENCY_CONFIG.pricingMode === "show_price";
 
   if (!cartOpen) return null;
 
@@ -171,13 +172,28 @@ export function CartDrawer() {
                         </div>
 
                         <div className="text-right">
-                          <div className="text-sm font-extrabold text-cta tabular-nums">
-                            {formatVnd(item.lineTotal)}
-                          </div>
-                          {item.tradeIn && (
-                            <div className="text-[11px] font-semibold text-lime-700 tabular-nums">
-                              Đã trừ -{formatVnd(item.lineTradeIn)} bình cũ
-                            </div>
+                          {showPrice ? (
+                            <>
+                              <div className="text-sm font-extrabold text-cta tabular-nums">
+                                {formatVnd(item.lineTotal)}
+                              </div>
+                              {item.tradeIn && (
+                                <div className="text-[11px] font-semibold text-lime-700 tabular-nums">
+                                  Đã trừ -{formatVnd(item.lineTradeIn)} bình cũ
+                                </div>
+                              )}
+                            </>
+                          ) : (
+                            <>
+                              <div className="text-xs font-extrabold text-cta">
+                                Báo giá theo thời điểm
+                              </div>
+                              {item.tradeIn && (
+                                <div className="text-[11px] font-semibold text-lime-700">
+                                  Kèm đổi bình cũ
+                                </div>
+                              )}
+                            </>
                           )}
                         </div>
                       </div>
@@ -195,9 +211,11 @@ export function CartDrawer() {
                       />
                       <RefreshCw className="h-3.5 w-3.5 text-lime-600" />
                       <span>
-                        Có bình cũ đổi lại (-
-                        {formatVnd(item.tradeInAmountPerItem)}/
-                        {item.purchaseMode === "pack" ? "bộ" : "bình"})
+                        {showPrice
+                          ? `Có bình cũ đổi lại (-${formatVnd(item.tradeInAmountPerItem)}/${
+                              item.purchaseMode === "pack" ? "bộ" : "bình"
+                            })`
+                          : "Có bình cũ đổi lại (khấu trừ theo giá thu cũ)"}
                       </span>
                     </label>
                   </div>
@@ -210,28 +228,42 @@ export function CartDrawer() {
         {/* Footer Totals */}
         {cart.length > 0 && (
           <div className="border-t border-slate-200 bg-slate-50 px-5 py-4">
-            <div className="space-y-1.5 text-sm">
-              <div className="flex items-center justify-between text-slate-600">
-                <span>Tạm tính</span>
-                <span className="font-semibold tabular-nums">
-                  {formatVnd(totals.subtotal)}
-                </span>
-              </div>
-              {totals.tradeInTotal > 0 && (
-                <div className="flex items-center justify-between text-lime-700">
-                  <span>Trừ thu hồi bình cũ</span>
-                  <span className="font-bold tabular-nums">
-                    -{formatVnd(totals.tradeInTotal)}
+            {showPrice ? (
+              <div className="space-y-1.5 text-sm">
+                <div className="flex items-center justify-between text-slate-600">
+                  <span>Tạm tính</span>
+                  <span className="font-semibold tabular-nums">
+                    {formatVnd(totals.subtotal)}
                   </span>
                 </div>
-              )}
-              <div className="flex items-center justify-between border-t border-slate-200 pt-2 text-base font-extrabold text-slate-900">
-                <span>Tổng thanh toán</span>
-                <span className="text-cta tabular-nums">
-                  {formatVnd(totals.grandTotal)}
-                </span>
+                {totals.tradeInTotal > 0 && (
+                  <div className="flex items-center justify-between text-lime-700">
+                    <span>Trừ thu hồi bình cũ</span>
+                    <span className="font-bold tabular-nums">
+                      -{formatVnd(totals.tradeInTotal)}
+                    </span>
+                  </div>
+                )}
+                <div className="flex items-center justify-between border-t border-slate-200 pt-2 text-base font-extrabold text-slate-900">
+                  <span>Tổng thanh toán</span>
+                  <span className="text-cta tabular-nums">
+                    {formatVnd(totals.grandTotal)}
+                  </span>
+                </div>
               </div>
-            </div>
+            ) : (
+              <div className="space-y-1 text-xs text-slate-600">
+                <div className="flex items-center justify-between text-sm font-extrabold text-slate-900">
+                  <span>Tổng số lượng đã chọn</span>
+                  <span className="text-cta tabular-nums">
+                    {totals.itemCount} bộ/sản phẩm
+                  </span>
+                </div>
+                <p>
+                  Báo giá sỉ/lẻ sẽ được kho {branch.province} xác nhận trực tiếp theo thời điểm qua SĐT / Zalo.
+                </p>
+              </div>
+            )}
 
             <div className="mt-4 grid grid-cols-1 gap-2">
               <Link
@@ -239,7 +271,9 @@ export function CartDrawer() {
                 onClick={closeCart}
                 className="flex items-center justify-center gap-2 rounded-full bg-cta px-5 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-cta-hover"
               >
-                Tiến hành đặt hàng / Lắp tận nơi
+                {showPrice
+                  ? "Tiến hành đặt hàng / Lắp tận nơi"
+                  : "Gửi yêu cầu báo giá & Đặt hàng"}
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <button

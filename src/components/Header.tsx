@@ -252,8 +252,10 @@ export function Header() {
                           {p.miniSpecTag} · {p.warrantyBadge}
                         </div>
                       </div>
-                      <span className="shrink-0 text-sm font-extrabold text-cta tabular-nums">
-                        {formatVnd(p.packPrice)}
+                      <span className="shrink-0 text-xs font-extrabold text-cta tabular-nums">
+                        {AGENCY_CONFIG.pricingMode === "show_price"
+                          ? formatVnd(p.packPrice)
+                          : "Liên hệ báo giá"}
                       </span>
                     </Link>
                   ))}
@@ -513,7 +515,7 @@ export function Header() {
                       Passion Graphene King 6024AH
                     </div>
                     <p className="mt-1 text-xs leading-relaxed text-slate-600">
-                      Vỏ đen vân nổi tản nhiệt, nặng chuẩn 7.0kg/bình, 700–800 chu kỳ sạc xả. Đổi bộ bình cũ trừ ngay 600.000 ₫.
+                      Vỏ đen vân nổi tản nhiệt, nặng chuẩn 7.0kg/bình, 700–800 chu kỳ sạc xả. Hỗ trợ thu bình cũ đổi mới &amp; chiết khấu sỉ cửa hàng.
                     </p>
                     <div className="mt-3 flex items-center gap-3">
                       <Link
@@ -601,7 +603,7 @@ export function Header() {
                       Đổi ắc quy chì lên Pin Lithium
                     </div>
                     <div className="mt-1.5 text-base font-extrabold text-slate-900">
-                      Thu bình cũ trừ đến 700.000 ₫
+                      Thu bình cũ đổi mới giá tốt
                     </div>
                     <p className="mt-1 text-xs leading-relaxed text-slate-600">
                       Kỹ thuật viên hỗ trợ đo hộc bình và đấu nối bộ sạc chuẩn Lithium tận nơi tại Pleiku, Kon Tum, Tuy Hòa.

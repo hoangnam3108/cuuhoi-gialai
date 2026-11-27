@@ -182,8 +182,19 @@ export function ProductDetailClient({ product }: ProductDetailClientProps) {
               )}
             </div>
           ) : (
-            <div className="text-xl font-extrabold text-cta">
-              Liên hệ Zalo / Hotline nhận báo giá ưu đãi tại {branch.province}
+            <div>
+              <div className="text-2xl font-extrabold text-cta">
+                Liên hệ báo giá theo thời điểm
+              </div>
+              <p className="mt-1 text-xs text-slate-600">
+                Tổng đại lý phân phối cho cửa hàng &amp; tiệm sửa xe tại Gia Lai, Kon Tum, Phú Yên — nhắn Zalo hoặc chọn số lượng gửi yêu cầu để nhận báo giá trực tiếp từ kho {branch.province}.
+              </p>
+              {hasTradeIn && (
+                <div className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-lime-100 px-3 py-1 text-xs font-bold text-lime-800">
+                  <RefreshCw className="h-3.5 w-3.5" />
+                  Đã chọn kèm thu hồi bình cũ đổi mới
+                </div>
+              )}
             </div>
           )}
 
@@ -191,7 +202,7 @@ export function ProductDetailClient({ product }: ProductDetailClientProps) {
           {!isLithium && (
             <div className="mt-5">
               <div className="text-xs font-extrabold uppercase tracking-wider text-slate-600">
-                Chọn quy cách mua
+                Chọn quy cách đặt
               </div>
               <div className="mt-2 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
                 <button
@@ -205,16 +216,22 @@ export function ProductDetailClient({ product }: ProductDetailClientProps) {
                 >
                   <div className="flex items-center justify-between">
                     <span className="text-sm font-extrabold text-navy">
-                      Mua trọn bộ ({product.packCount} bình)
+                      Trọn bộ ({product.packCount} bình)
                     </span>
                     <span className="rounded bg-cta px-1.5 py-0.5 text-[10px] font-bold text-white">
                       Khuyên dùng
                     </span>
                   </div>
-                  <div className="mt-1 text-xs font-bold text-cta tabular-nums">
-                    {formatVnd(product.packPrice)} · Đổi bình cũ trừ{" "}
-                    {formatVnd(product.tradeInPerPack)}
-                  </div>
+                  {AGENCY_CONFIG.pricingMode === "show_price" ? (
+                    <div className="mt-1 text-xs font-bold text-cta tabular-nums">
+                      {formatVnd(product.packPrice)} · Đổi bình cũ trừ{" "}
+                      {formatVnd(product.tradeInPerPack)}
+                    </div>
+                  ) : (
+                    <div className="mt-1 text-xs font-bold text-cta">
+                      Báo giá theo bộ · Có chiết khấu sỉ
+                    </div>
+                  )}
                   <div className="mt-0.5 text-[11px] text-slate-500">
                     Đồng bộ điện áp toàn bộ xe, bảo hành trọn vẹn
                   </div>
@@ -230,12 +247,18 @@ export function ProductDetailClient({ product }: ProductDetailClientProps) {
                   }`}
                 >
                   <div className="text-sm font-extrabold text-navy">
-                    Mua lẻ 1 bình (12V)
+                    Đặt lẻ theo bình (12V)
                   </div>
-                  <div className="mt-1 text-xs font-bold text-slate-700 tabular-nums">
-                    {formatVnd(product.unitPrice)}/bình · Đổi cũ trừ{" "}
-                    {formatVnd(product.tradeInPerUnit)}
-                  </div>
+                  {AGENCY_CONFIG.pricingMode === "show_price" ? (
+                    <div className="mt-1 text-xs font-bold text-slate-700 tabular-nums">
+                      {formatVnd(product.unitPrice)}/bình · Đổi cũ trừ{" "}
+                      {formatVnd(product.tradeInPerUnit)}
+                    </div>
+                  ) : (
+                    <div className="mt-1 text-xs font-bold text-slate-700">
+                      Báo giá theo số lượng bình
+                    </div>
+                  )}
                   <div className="mt-0.5 text-[11px] text-slate-500">
                     Phù hợp thay lẻ 1 bình hoặc khách đặt số lượng tùy chọn
                   </div>
@@ -256,11 +279,17 @@ export function ProductDetailClient({ product }: ProductDetailClientProps) {
                     Có bình cũ đổi lại
                   </div>
                   <div className="text-xs text-slate-600 tabular-nums">
-                    Thu hồi bình cũ tại nhà — trừ ngay{" "}
-                    <strong className="text-lime-700">
-                      -{formatVnd(tradeInPerItem * quantity)}
-                    </strong>{" "}
-                    vào tổng đơn hàng
+                    {AGENCY_CONFIG.pricingMode === "show_price" ? (
+                      <>
+                        Thu hồi bình cũ tại nhà — trừ ngay{" "}
+                        <strong className="text-lime-700">
+                          -{formatVnd(tradeInPerItem * quantity)}
+                        </strong>{" "}
+                        vào tổng đơn hàng
+                      </>
+                    ) : (
+                      "Hỗ trợ thu hồi bình cũ đổi mới — khấu trừ trực tiếp theo giá thu hồi thời điểm"
+                    )}
                   </div>
                 </div>
               </div>

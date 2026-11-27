@@ -68,6 +68,7 @@ export default function CheckoutPage() {
   const [copiedCode, setCopiedCode] = useState(false);
 
   const branch = getBranchById(province);
+  const showPrice = AGENCY_CONFIG.pricingMode === "show_price";
   const previewTransferNote = `CUUHOI ${phone || "DATBINH"}`;
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -97,9 +98,9 @@ export default function CheckoutPage() {
         estimatedQuantity: customerType === "wholesale" ? estimatedQuantity : "",
         note: note.trim(),
         paymentMethod,
-        subtotal: totals.subtotal,
-        tradeInTotal: totals.tradeInTotal,
-        grandTotal: totals.grandTotal,
+        subtotal: showPrice ? totals.subtotal : 0,
+        tradeInTotal: showPrice ? totals.tradeInTotal : 0,
+        grandTotal: showPrice ? totals.grandTotal : 0,
         items: cart.map((i) => ({
           productId: i.productId,
           name: i.product.shortName,
@@ -107,7 +108,7 @@ export default function CheckoutPage() {
           purchaseMode: i.purchaseMode,
           quantity: i.quantity,
           tradeIn: i.tradeIn,
-          lineTotal: i.lineTotal,
+          lineTotal: showPrice ? i.lineTotal : 0,
         })),
       };
 
@@ -130,31 +131,31 @@ export default function CheckoutPage() {
                 (i) =>
                   `- ${i.product.shortName} (${
                     i.purchaseMode === "pack" ? i.product.packLabel : "Lẻ 1 bình"
-                  }) x${i.quantity}${i.tradeIn ? " [Đổi bình cũ]" : ""}: ${formatVnd(
-                    i.lineTotal
-                  )}`
+                  }) x${i.quantity}${i.tradeIn ? " [Đổi bình cũ]" : ""}${
+                    showPrice ? `: ${formatVnd(i.lineTotal)}` : ""
+                  }`
               )
               .join("\n")
-          : "- Chưa chọn mã cụ thể (nhờ đại lý tư vấn theo xe/nhu cầu)";
+          : "- Chưa chọn mã cụ thể (nhờ đại lý tư vấn & báo giá theo nhu cầu)";
 
       const zaloMessage = [
-        `ĐƠN HÀNG #${orderCode}`,
+        `ĐƠN HÀNG / YÊU CẦU BÁO GIÁ #${orderCode}`,
         `Đối tượng: ${
           customerType === "wholesale"
             ? `Đại lý / Tiệm sửa xe (${shopName || "Khách sỉ"} · SL: ${estimatedQuantity})`
-            : "Khách lẻ giao lắp tận nơi"
+            : "Khách lẻ"
         }`,
         `Khu vực: ${branch.province}`,
         `Khách hàng: ${fullName.trim()} — SĐT: ${phone.trim()}`,
         address.trim() ? `Địa chỉ: ${address.trim()}` : null,
         vehicleModel.trim() ? `Dòng xe: ${vehicleModel.trim()}` : null,
         `Sản phẩm:\n${itemLines}`,
-        totals.tradeInTotal > 0
+        showPrice && totals.tradeInTotal > 0
           ? `Đã trừ bình cũ: -${formatVnd(totals.tradeInTotal)}`
           : null,
-        totals.grandTotal > 0
+        showPrice && totals.grandTotal > 0
           ? `Tổng dự kiến: ${formatVnd(totals.grandTotal)}`
-          : null,
+          : "Giá: Báo giá theo thời điểm",
         `Thanh toán: ${
           paymentMethod === "vietqr" ? "Chuyển khoản VietQR" : "COD kiểm tra hàng"
         }`,
@@ -173,9 +174,9 @@ export default function CheckoutPage() {
         address: address.trim(),
         vehicleModel: vehicleModel.trim(),
         paymentMethod,
-        subtotal: totals.subtotal,
-        tradeInTotal: totals.tradeInTotal,
-        grandTotal: totals.grandTotal,
+        subtotal: showPrice ? totals.subtotal : 0,
+        tradeInTotal: showPrice ? totals.tradeInTotal : 0,
+        grandTotal: showPrice ? totals.grandTotal : 0,
         status: data.status || "Đã tiếp nhận",
         items: cart.map((i) => ({
           name: i.product.shortName,
@@ -183,7 +184,7 @@ export default function CheckoutPage() {
           purchaseMode: i.purchaseMode,
           quantity: i.quantity,
           tradeIn: i.tradeIn,
-          lineTotal: i.lineTotal,
+          lineTotal: showPrice ? i.lineTotal : 0,
         })),
       });
 
@@ -196,7 +197,7 @@ export default function CheckoutPage() {
         address: address.trim(),
         vehicleModel: vehicleModel.trim(),
         paymentMethod,
-        grandTotal: totals.grandTotal,
+        grandTotal: showPrice ? totals.grandTotal : 0,
         zaloMessage,
       });
 
@@ -582,7 +583,7 @@ export default function CheckoutPage() {
             {paymentMethod === "vietqr" && (
               <div className="mt-4">
                 <VietQrCard
-                  amount={totals.grandTotal}
+                  amount={showPrice ? totals.grandTotal : 0}
                   transferNote={previewTransferNote}
                   compact
                 />
@@ -615,7 +616,7 @@ export default function CheckoutPage() {
                           {p.shortName}
                         </div>
                         <div className="text-[11px] font-bold text-cta tabular-nums">
-                          {formatVnd(p.packPrice)}
+                          {showPrice ? formatVnd(p.packPrice) : "Liên hệ báo giá"}
                         </div>
                       </div>
                       <button
@@ -657,7 +658,7 @@ export default function CheckoutPage() {
                           × {item.quantity}
                         </div>
                         <div className="mt-1 text-xs font-extrabold text-cta tabular-nums">
-                          {formatVnd(item.lineTotal)}
+                          {showPrice ? formatVnd(item.lineTotal) : "Báo giá theo thời điểm"}
                         </div>
                       </div>
                     </div>
@@ -670,7 +671,9 @@ export default function CheckoutPage() {
                         className="h-3.5 w-3.5 rounded border-slate-300 text-passion"
                       />
                       <RefreshCw className="h-3 w-3" />
-                      Đổi bình cũ (-{formatVnd(item.tradeInAmountPerItem * item.quantity)})
+                      {showPrice
+                        ? `Đổi bình cũ (-${formatVnd(item.tradeInAmountPerItem * item.quantity)})`
+                        : "Có bình cũ đổi lại (khấu trừ theo giá thời điểm)"}
                     </label>
                   </div>
                 ))}
@@ -679,30 +682,50 @@ export default function CheckoutPage() {
 
             {/* Totals Breakdown */}
             <div className="mt-5 space-y-2 border-t border-slate-200 pt-4 text-sm">
-              <div className="flex justify-between text-slate-600">
-                <span>Tạm tính</span>
-                <span className="font-semibold tabular-nums">
-                  {formatVnd(totals.subtotal)}
-                </span>
-              </div>
-              {totals.tradeInTotal > 0 && (
-                <div className="flex justify-between text-lime-700">
-                  <span>Trừ thu hồi bình cũ</span>
-                  <span className="font-bold tabular-nums">
-                    -{formatVnd(totals.tradeInTotal)}
-                  </span>
-                </div>
+              {showPrice ? (
+                <>
+                  <div className="flex justify-between text-slate-600">
+                    <span>Tạm tính</span>
+                    <span className="font-semibold tabular-nums">
+                      {formatVnd(totals.subtotal)}
+                    </span>
+                  </div>
+                  {totals.tradeInTotal > 0 && (
+                    <div className="flex justify-between text-lime-700">
+                      <span>Trừ thu hồi bình cũ</span>
+                      <span className="font-bold tabular-nums">
+                        -{formatVnd(totals.tradeInTotal)}
+                      </span>
+                    </div>
+                  )}
+                  <div className="flex justify-between text-slate-600">
+                    <span>Công lắp đặt nội thành ({branch.city})</span>
+                    <span className="font-bold text-passion">Miễn phí</span>
+                  </div>
+                  <div className="flex justify-between border-t border-slate-200 pt-2.5 text-base font-extrabold text-navy">
+                    <span>Tổng thanh toán dự kiến</span>
+                    <span className="text-cta tabular-nums">
+                      {formatVnd(totals.grandTotal)}
+                    </span>
+                  </div>
+                </>
+              ) : (
+                <>
+                  <div className="flex justify-between text-slate-600">
+                    <span>Tổng số lượng</span>
+                    <span className="font-bold text-navy tabular-nums">
+                      {totals.itemCount} bộ/sản phẩm
+                    </span>
+                  </div>
+                  <div className="flex justify-between border-t border-slate-200 pt-2.5 text-base font-extrabold text-navy">
+                    <span>Giá thanh toán</span>
+                    <span className="text-cta">Báo giá theo thời điểm</span>
+                  </div>
+                  <p className="text-xs text-slate-500">
+                    Kho {branch.province} sẽ liên hệ báo giá sỉ/lẻ chính xác ngay khi nhận đơn.
+                  </p>
+                </>
               )}
-              <div className="flex justify-between text-slate-600">
-                <span>Công lắp đặt nội thành ({branch.city})</span>
-                <span className="font-bold text-passion">Miễn phí</span>
-              </div>
-              <div className="flex justify-between border-t border-slate-200 pt-2.5 text-base font-extrabold text-navy">
-                <span>Tổng thanh toán dự kiến</span>
-                <span className="text-cta tabular-nums">
-                  {formatVnd(totals.grandTotal)}
-                </span>
-              </div>
             </div>
 
             {error && (
