@@ -37,7 +37,7 @@ const COMPARISON_ROWS = [
     phylion: "Cao hơn ban đầu (từ 4.45 triệu), tối ưu chi phí dài hạn",
   },
   {
-    criteria: "Nhu cầu phù hợp nhất",
+    criteria: "Nhu cầu phù hợp",
     passion: "Đi học/đi làm phổ thông, sạc tại nhà, ngân sách hợp lý",
     phylion: "Cần xe nhẹ dắt dễ, nhà chung cư tháo pin sạc, chạy cường độ cao",
   },
@@ -65,7 +65,7 @@ export function PhylionCollectionSection() {
               Nâng cấp Pin Lithium Phylion — Nhẹ xe &amp; An toàn BMS
             </h2>
             <p className="mt-1 text-sm text-slate-600">
-              Thương hiệu pin xe điện hàng đầu thế giới thành lập từ 2003, phân phối độc quyền bởi Cửu Hội tại Việt Nam.
+              Thương hiệu pin xe điện quốc tế thành lập từ năm 2003, phân phối chính thức bởi Cửu Hội tại Việt Nam.
             </p>
           </div>
 

@@ -76,7 +76,7 @@ function matchProductsByQuery(input: string): {
         PRODUCTS.find((p) => p.id === "phylion-4824")!,
       ].filter(Boolean),
       reason:
-        "3 bộ bình & Pin Lithium bán chạy nhất tại Gia Lai, Kon Tum, Phú Yên:",
+        "3 bộ bình & Pin Lithium được nhiều khách hàng chọn lắp tại Gia Lai, Kon Tum, Phú Yên:",
     };
   }
 
@@ -163,7 +163,7 @@ function matchProductsByQuery(input: string): {
 
   return {
     products: scored,
-    reason: `Gợi ý chính xác nhất cho "${input}":`,
+    reason: `Gợi ý phù hợp cho "${input}":`,
   };
 }
 

@@ -643,7 +643,7 @@ export function Header() {
                   </div>
                   <div className="col-span-4 rounded-xl border border-slate-200 bg-slate-50 p-4">
                     <div className="text-xs font-extrabold uppercase tracking-wider text-navy">
-                      Phân phối độc quyền bởi Cửu Hội
+                      Phân phối chính thức bởi Cửu Hội
                     </div>
                     <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
                       Ắc quy Zman có đủ giải công suất từ 12Ah, 20Ah (xe đạp/máy điện) đến 32Ah, 39Ah và 46Ah–80Ah cho xe tải nhẹ, xe điện du lịch &amp; UPS.

@@ -59,8 +59,8 @@ export const PROVINCE_SEO_DATA: Record<ProvinceKey, ProvinceSeoData> = {
         a: "Có. Kho TP. Pleiku gửi hàng theo các tuyến xe khách quen hoặc giao tận nơi cho đơn đại lý trong ngày. Mọi bộ bình đều được đo áp từng viên và dán tem bảo hành Cửu Hội trước khi đóng gói.",
       },
       {
-        q: "Xe máy điện đi đường dốc Pleiku nên thay bình nào bền nhất?",
-        a: "Với xe máy điện 5 bình 60V, Passion Graphene King 6024AH (nặng 7kg/bình, bảo hành phồng 10 tháng, lỗi NSX 20 tháng) hoặc 6036.2AH (36.2Ah) là lựa chọn tối ưu nhất cho dốc cao.",
+        q: "Xe máy điện đi đường dốc Pleiku nên thay bình nào bền bỉ?",
+        a: "Với xe máy điện 5 bình 60V, Passion Graphene King 6024AH (nặng 7kg/bình, bảo hành phồng 10 tháng, lỗi NSX 20 tháng) hoặc 6036.2AH (36.2Ah) là lựa chọn rất phù hợp cho đường dốc cao.",
       },
     ],
   },

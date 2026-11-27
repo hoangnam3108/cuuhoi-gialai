@@ -34,14 +34,14 @@ export const ARTICLES: Article[] = [
       {
         heading: "1. Điểm giống nhau giữa Passion Graphene King 6024AH và 6036.2AH",
         paragraphs: [
-          "Cả hai phiên bản đều thuộc phân khúc cao cấp nhất trong dòng ắc quy axit-chì của Công ty TNHH Cửu Hội. Cả hai sử dụng công nghệ vật liệu Graphene kết hợp xúc tác đất hiếm, chì mới 100%, vỏ nhựa ABS nguyên sinh chống phồng và được sản xuất trên dây chuyền tự động hóa bằng Robot.",
+          "Cả hai phiên bản đều thuộc phân khúc cao cấp trong dòng ắc quy axit-chì của Công ty TNHH Cửu Hội. Cả hai sử dụng công nghệ vật liệu Graphene kết hợp xúc tác đất hiếm, chì mới 100%, vỏ nhựa ABS nguyên sinh chống phồng và được sản xuất trên dây chuyền tự động hóa bằng Robot.",
           "Cả hai đều có điện áp danh định 12V/bình, điện áp ngưỡng 10.5V và thường được ghép bộ 5 bình (60V) cho các dòng xe máy điện tại Việt Nam.",
         ],
       },
       {
         heading: "2. Khác biệt cốt lõi về thông số kỹ thuật",
         paragraphs: [
-          "Sự khác nhau lớn nhất nằm ở dung lượng lưu trữ, trọng lượng bản cực và số chu kỳ sạc xả — quyết định trực tiếp đến quãng đường di chuyển và kích thước khoang lắp đặt:",
+          "Sự khác nhau chính nằm ở dung lượng lưu trữ, trọng lượng bản cực và số chu kỳ sạc xả — quyết định trực tiếp đến quãng đường di chuyển và kích thước khoang lắp đặt:",
         ],
         bullets: [
           "Passion Graphene King 6024AH: Dung lượng ~24Ah, trọng lượng 7.0 kg/bình, vỏ đen vân nổi tản nhiệt, 700–800 chu kỳ sạc xả. Vừa khít hộc bình tiêu chuẩn của hầu hết xe máy điện Vespa, Xmen, Dibao, Yadea, DKBike.",
@@ -52,7 +52,7 @@ export const ARTICLES: Article[] = [
         heading: "3. Địa hình Gia Lai, Kon Tum, Phú Yên nên chọn mã nào?",
         paragraphs: [
           "Không phải lúc nào bình dung lượng lớn hơn cũng lắp vừa xe của bạn. Trước khi chọn 6036.2AH, kỹ thuật viên cần đo kích thước lọt lòng của hộc chứa bình và kiểm tra công suất bộ sạc.",
-          "Nếu xe dùng hộc phổ thông (Vespa, Xmen, Gogo) chạy đi học, đi làm 20–50 km/ngày: chọn Graphene King 6024AH là chuẩn nhất, vừa khít hộc, tải khỏe và bảo hành tới 20 tháng lỗi NSX / 10 tháng phồng. Nếu xe có khoang lớn, chạy giao hàng hoặc thường xuyên leo đèo dốc dài tại Pleiku – Kon Tum: 6036.2AH mang lại quãng đường và tuổi thọ vượt trội.",
+          "Nếu xe dùng hộc phổ thông (Vespa, Xmen, Gogo) chạy đi học, đi làm 20–50 km/ngày: chọn Graphene King 6024AH là rất phù hợp, vừa khít hộc, tải khỏe và bảo hành tới 20 tháng lỗi NSX / 10 tháng phồng. Nếu xe có khoang lớn, chạy giao hàng hoặc thường xuyên leo đèo dốc dài tại Pleiku – Kon Tum: 6036.2AH mang lại quãng đường và tuổi thọ bền bỉ.",
         ],
       },
     ],
@@ -124,7 +124,7 @@ export const ARTICLES: Article[] = [
         ],
       },
       {
-        heading: "2. 5 nguyên nhân hàng đầu gây mùi khét khi sạc",
+        heading: "2. 5 nguyên nhân phổ biến gây mùi khét khi sạc",
         paragraphs: [
           "Từ thực tế bảo hành tại hệ thống đại lý Cửu Hội, mùi khét khi sạc thường xuất phát từ 5 nguyên nhân sau:",
         ],

@@ -255,7 +255,7 @@ export default function CheckoutPage() {
           {/* Primary Action: Send Order via Zalo */}
           <div className="mt-6 rounded-xl border border-blue-200 bg-blue-50/70 p-4 text-center">
             <p className="text-xs font-semibold text-[#0B3B70]">
-              Gửi ngay chi tiết đơn qua Zalo để kỹ thuật viên chốt lịch lắp nhanh nhất:
+              Gửi ngay chi tiết đơn qua Zalo để kỹ thuật viên chốt lịch lắp nhanh chóng:
             </p>
             <a
               href={buildZaloOrderLink(completed.zaloMessage)}

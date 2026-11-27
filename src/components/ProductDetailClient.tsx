@@ -183,7 +183,7 @@ export function ProductDetailClient({ product }: ProductDetailClientProps) {
             </div>
           ) : (
             <div className="text-xl font-extrabold text-cta">
-              Liên hệ Zalo / Hotline nhận giá tốt nhất tại {branch.province}
+              Liên hệ Zalo / Hotline nhận báo giá ưu đãi tại {branch.province}
             </div>
           )}
 

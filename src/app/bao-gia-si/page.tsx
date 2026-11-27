@@ -32,7 +32,7 @@ const WHOLESALE_TIERS = [
     tier: "Gói Cửa hàng xe điện",
     qty: "Từ 15 – 49 bộ / tháng",
     perks: [
-      "Bảng giá đại lý cấp 2 cạnh tranh nhất khu vực Tây Nguyên – Phú Yên",
+      "Bảng giá đại lý cấp 2 cạnh tranh tại khu vực Tây Nguyên – Phú Yên",
       "Hỗ trợ kệ trưng bày, biển bảng nhận diện Passion & Cửu Hội",
       "Thu gom bình chì cũ số lượng lớn giá cao, thanh toán linh hoạt",
     ],
@@ -190,7 +190,7 @@ export default function WholesalePage() {
           ) : (
             <form onSubmit={handleSubmit} className="space-y-4">
               <h2 className="text-xl font-extrabold text-navy">
-                Đăng ký nhận bảng giá sỉ mới nhất
+                Đăng ký nhận bảng giá sỉ hiện hành
               </h2>
               <p className="text-xs text-slate-500">
                 Áp dụng cho tiệm sửa xe máy, cửa hàng xe điện và cộng tác viên tại Gia Lai, Kon Tum, Phú Yên.

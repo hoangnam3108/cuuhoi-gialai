@@ -103,9 +103,9 @@ export const PRODUCTS: Product[] = [
     summary:
       "Dòng ắc quy quốc dân nhận diện màu xanh nõn chuối của Cửu Hội, chì nguyên chất 100%, chạy êm và tiết kiệm cho các dòng xe máy điện phổ thông.",
     description:
-      "Ắc quy Passion Black Gold 4822.3AH là mẫu bình bán chạy hàng đầu của Công ty TNHH Cửu Hội. Sử dụng 100% chì mới tinh khiết kết hợp công nghệ đất hiếm và vỏ nhựa ABS nguyên sinh chịu nhiệt, giúp bình ít tự xả, chịu rung xóc tốt và hạn chế tối đa tình trạng phồng rộp khi di chuyển đường dài tại Tây Nguyên và miền Trung.",
+      "Ắc quy Passion Black Gold 4822.3AH là mẫu bình phổ biến của Công ty TNHH Cửu Hội. Sử dụng 100% chì mới tinh khiết kết hợp công nghệ đất hiếm và vỏ nhựa ABS nguyên sinh chịu nhiệt, giúp bình ít tự xả, chịu rung xóc tốt và hạn chế tối đa tình trạng phồng rộp khi di chuyển đường dài tại Tây Nguyên và miền Trung.",
     highlights: [
-      "Nhận diện màu xanh nõn chuối chữ trắng độc quyền Passion chính hãng Cửu Hội.",
+      "Nhận diện màu xanh nõn chuối chữ trắng đặc trưng của Passion chính hãng Cửu Hội.",
       "Dung lượng thực ~22.3Ah, trọng lượng chuẩn 6.6kg/bình cho quãng đường ổn định 70–90 km/lần sạc.",
       "Chứng nhận Cục Đăng Kiểm Việt Nam, sản xuất trên dây chuyền tự động hóa Robot độ chính xác 99.9%.",
       "Không cần đợi kiệt điện mới sạc: chạy về để nguội khoảng 30 phút là có thể cắm sạc ngay.",
@@ -182,11 +182,11 @@ export const PRODUCTS: Product[] = [
     summary:
       "Dòng Graphene King vỏ đen vân nổi tản nhiệt, dung lượng 24Ah nặng chuẩn 7.0kg/bình, bảo hành vượt trội đến 20 tháng lỗi NSX và 10 tháng phồng bình.",
     description:
-      "Passion Graphene King 6024AH ứng dụng vật liệu Graphene kết hợp xúc tác đất hiếm giúp tăng tốc độ dẫn điện, giảm sinh nhiệt khi leo dốc và kéo dài tuổi thọ 700–800 chu kỳ sạc xả. Đây là lựa chọn cân bằng hoàn hảo cho xe máy điện 5 bình (60V) cần đi xa, tải khỏe trên đường đèo dốc Gia Lai, Kon Tum hoặc nắng nóng Phú Yên.",
+      "Passion Graphene King 6024AH ứng dụng vật liệu Graphene kết hợp xúc tác đất hiếm giúp tăng tốc độ dẫn điện, giảm sinh nhiệt khi leo dốc và kéo dài tuổi thọ 700–800 chu kỳ sạc xả. Đây là lựa chọn cân bằng cho xe máy điện 5 bình (60V) cần đi xa, tải khỏe trên đường đèo dốc Gia Lai, Kon Tum hoặc nắng nóng Phú Yên.",
     highlights: [
       "Công nghệ Graphene + Đất hiếm chịu dòng xả cao, tăng lực kéo khi chở 2 người lên dốc.",
-      "Vỏ nhựa ABS nguyên sinh màu đen có vân nổi tản nhiệt, chống phồng bình vượt trội.",
-      "Bảo hành cao cấp nhất phân khúc: 20 tháng lỗi NSX và 10 tháng đổi mới nếu phồng.",
+      "Vỏ nhựa ABS nguyên sinh màu đen có vân nổi tản nhiệt, chống phồng bình hiệu quả.",
+      "Chính sách bảo hành dài hạn: 20 tháng lỗi NSX và 10 tháng đổi mới nếu phồng.",
       "Trọng lượng chuẩn 7.0 kg/bình, đạt 700 – 800 chu kỳ sạc xả bền bỉ.",
     ],
     compatibleVehicles: [
@@ -269,7 +269,7 @@ export const PRODUCTS: Product[] = [
     highlights: [
       "Dung lượng cực lớn 36.2Ah — tăng quãng đường di chuyển thêm ~30% so với bình 20–24Ah.",
       "~1.500 chu kỳ sạc xả nhờ hợp kim chì tinh khiết kết hợp Graphene thế hệ mới.",
-      "Tải khỏe, leo dốc mượt — khuyến nghị số 1 cho địa hình đồi dốc Pleiku (Gia Lai) & Kon Tum.",
+      "Tải khỏe, leo dốc mượt — lựa chọn phù hợp cho địa hình đồi dốc Pleiku (Gia Lai) & Kon Tum.",
       "Kỹ thuật viên hỗ trợ đo kích thước hộc bình miễn phí trước khi lắp đặt.",
     ],
     compatibleVehicles: [
@@ -443,7 +443,7 @@ export const PRODUCTS: Product[] = [
       "Khách ở nhà cao tầng/chung cư cần tháo pin mang vào phòng sạc",
     ],
     specs: [
-      { label: "Thương hiệu", value: "Phylion (Tinh Hằng) · Phân phối độc quyền Cửu Hội" },
+      { label: "Thương hiệu", value: "Phylion (Tinh Hằng) · Phân phối chính thức Cửu Hội" },
       { label: "Loại Cell", value: "Lithium-ion LMO + LMFP tích hợp BMS" },
       { label: "Điện áp danh định", value: "48V" },
       { label: "Dung lượng", value: "12Ah" },
@@ -625,9 +625,9 @@ export const PRODUCTS: Product[] = [
       "/images/cuuhoi/phylion-4824-2.png",
     ],
     summary:
-      "Mẫu Pin Lithium 48V-24Ah bán chạy nhất của Phylion: chỉ 9.4kg, kích thước 184×156×265mm gọn đẹp, đi xa và sạc nhanh cho xe máy điện 48V.",
+      "Mẫu Pin Lithium 48V-24Ah được nhiều khách hàng lựa chọn của Phylion: chỉ 9.4kg, kích thước 184×156×265mm gọn đẹp, đi xa và sạc nhanh cho xe máy điện 48V.",
     description:
-      "Pin Lithium Phylion 4824 (4824-G4) được phân phối độc quyền bởi Cửu Hội, sử dụng tổ hợp cell LMO + LMFP độ ổn định nhiệt cao cùng mạch BMS thông minh. Dòng xả tối đa 30A giúp xe vận hành bốc, tiết kiệm không gian cốp và giảm trọng lượng xe xuống còn chưa tới 1/3 so với bộ ắc quy chì truyền thống.",
+      "Pin Lithium Phylion 4824 (4824-G4) được phân phối chính thức bởi Cửu Hội, sử dụng tổ hợp cell LMO + LMFP độ ổn định nhiệt cao cùng mạch BMS thông minh. Dòng xả tối đa 30A giúp xe vận hành bốc, tiết kiệm không gian cốp và giảm trọng lượng xe xuống còn chưa tới 1/3 so với bộ ắc quy chì truyền thống.",
     highlights: [
       "Chỉ nặng 9.4kg nhưng cho dung lượng thực 24Ah — xe nhẹ, bốc và ít hao mòn lốp/phanh.",
       "Tích hợp BMS thông minh chống quá sạc, quá xả, đoản mạch và quá nhiệt.",
@@ -759,7 +759,7 @@ export const PRODUCTS: Product[] = [
       "/images/cuuhoi/phylion-6425-2.jpg",
     ],
     summary:
-      "Công nghệ cell LFP chống cháy nổ hàng đầu, xả mạnh 55.2A, đạt chuẩn Cục Đăng Kiểm VN, tương thích hệ sinh thái Yadea, Aima, Tailg.",
+      "Công nghệ cell LFP độ ổn định nhiệt cao, xả mạnh 55.2A, đạt chuẩn Cục Đăng Kiểm VN, tương thích hệ sinh thái Yadea, Aima, Tailg.",
     description:
       "Pin Lithium Phylion 6425 dùng cell LFP (LiFePO4) nổi tiếng với độ an toàn nhiệt cực cao và tuổi thọ trên 2.000 chu kỳ sạc xả. Tích hợp BMS kiểm soát điện áp ngưỡng từng cell 2.5V, đảm bảo vận hành bền bỉ dưới nắng nóng miền Trung Phú Yên.",
     highlights: [
@@ -899,7 +899,7 @@ export const PRODUCTS: Product[] = [
     summary:
       "Pack Pin LFP 76.8V-25Ah xả mạnh 57.5A cho xe máy điện hiệu suất cao chạy đường trường & đèo dốc Tây Nguyên, tuổi thọ trên 2.000 chu kỳ.",
     description:
-      "Pin Lithium Phylion 7625 sử dụng lõi LFP 24S (76.8V danh định), ngưỡng sạc/xả cell 3.65V/2.5V được kiểm soát chặt chẽ bởi BMS. Phù hợp với các dòng xe máy điện công suất lớn muốn thay thế hệ 6 bình 72V để đạt độ bền và an toàn cao nhất.",
+      "Pin Lithium Phylion 7625 sử dụng lõi LFP 24S (76.8V danh định), ngưỡng sạc/xả cell 3.65V/2.5V được kiểm soát chặt chẽ bởi BMS. Phù hợp với các dòng xe máy điện công suất lớn muốn thay thế hệ 6 bình 72V để đạt độ bền và mức an toàn cao.",
     highlights: [
       "Cell LFP 76.8V chịu dòng xả lên tới 57.5A, không tụt áp khi tải nặng.",
       "Tuổi thọ trên 2.000 chu kỳ — đầu tư 1 lần dùng bền 5–7 năm.",
@@ -963,7 +963,7 @@ export const PRODUCTS: Product[] = [
     summary:
       "Dòng ắc quy nhập khẩu chính ngạch Cửu Hội tối ưu chi phí cho xe đạp điện 4 bình 48V, trọng lượng 4.0kg/bình, được nhiều tiệm sửa xe ưa chuộng.",
     description:
-      "Ắc quy Zman 4812AH được sản xuất tại nhà máy đối tác Zman và phân phối độc quyền bởi Công ty TNHH Cửu Hội. Với mức giá hợp lý, độ ổn định cao và nguồn hàng dồi dào, đây là mã bình rất được các gia đình tiết kiệm chi phí và đại lý/tiệm sửa xe tại Gia Lai, Kon Tum, Phú Yên tin dùng.",
+      "Ắc quy Zman 4812AH được sản xuất tại nhà máy đối tác Zman và phân phối chính thức bởi Công ty TNHH Cửu Hội. Với mức giá hợp lý, độ ổn định cao và nguồn hàng dồi dào, đây là mã bình rất được các gia đình tiết kiệm chi phí và đại lý/tiệm sửa xe tại Gia Lai, Kon Tum, Phú Yên tin dùng.",
     highlights: [
       "Nhập khẩu chính ngạch Công ty TNHH Cửu Hội — đầy đủ tem bảo hành điện tử.",
       "Trọng lượng chuẩn 4.0 kg/bình, điện áp ngưỡng 10.5V ổn định.",
@@ -974,7 +974,7 @@ export const PRODUCTS: Product[] = [
       "Phù hợp khách cần bộ bình bền giá mềm & tiệm sửa xe thay nhanh",
     ],
     specs: [
-      { label: "Thương hiệu", value: "Zman (Phân phối độc quyền Cửu Hội)" },
+      { label: "Thương hiệu", value: "Zman (Phân phối chính thức Cửu Hội)" },
       { label: "Loại ắc quy", value: "Ắc quy axit chì kín khí" },
       { label: "Điện áp danh định", value: "12V/bình (Bộ 4 bình 48V)" },
       { label: "Dung lượng", value: "~12Ah" },
@@ -1032,7 +1032,7 @@ export const PRODUCTS: Product[] = [
       "Xe máy điện phổ thông 4–5 bình: Vespa, Xmen, Milan, Zoomer",
     ],
     specs: [
-      { label: "Thương hiệu", value: "Zman (Phân phối độc quyền Cửu Hội)" },
+      { label: "Thương hiệu", value: "Zman (Phân phối chính thức Cửu Hội)" },
       { label: "Loại ắc quy", value: "Ắc quy axit chì kín khí" },
       { label: "Điện áp danh định", value: "12V/bình (Lắp 4 bình 48V hoặc 5 bình 60V)" },
       { label: "Dung lượng", value: "~20Ah" },
@@ -1225,7 +1225,7 @@ export const CATEGORY_MAP: Record<string, CategoryMeta> = {
     title: "Ắc quy Zman chính hãng Cửu Hội",
     eyebrow: "THƯƠNG HIỆU ZMAN",
     description:
-      "Các mã bình ắc quy Zman từ 12Ah, 20Ah đến 32Ah, 39Ah phân phối độc quyền bởi Cửu Hội — giá kinh tế, chiết khấu sỉ hấp dẫn cho tiệm sửa xe.",
+      "Các mã bình ắc quy Zman từ 12Ah, 20Ah đến 32Ah, 39Ah phân phối chính thức bởi Cửu Hội — giá kinh tế, chiết khấu sỉ hấp dẫn cho tiệm sửa xe.",
     filter: (p) => p.brand === "zman",
   },
   "xe-dap-dien-48v": {

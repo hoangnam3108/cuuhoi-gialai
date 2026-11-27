@@ -21,7 +21,7 @@ const PILLARS = [
     icon: ShieldCheck,
     stat: "Cục Đăng Kiểm VN",
     title: "Kiểm định chất lượng nghiêm ngặt",
-    desc: "Đơn vị tiên phong đưa đoàn Cục Đăng Kiểm Việt Nam sang kiểm tra trực tiếp nhà máy, cấp chứng nhận hợp quy cho từng dòng Passion & Phylion.",
+    desc: "Phối hợp đưa đoàn Cục Đăng Kiểm Việt Nam sang kiểm tra trực tiếp nhà máy, cấp chứng nhận hợp quy cho từng dòng Passion & Phylion.",
     image: "/images/cuuhoi/trust-dang-kiem.jpg",
   },
   {
@@ -35,7 +35,7 @@ const PILLARS = [
     icon: Cpu,
     stat: "100% dây chuyền Robot",
     title: "Tự động hóa độ chính xác 99.9%",
-    desc: "Toàn bộ công đoạn sản xuất và kiểm tra chất lượng đồng bộ bằng Robot giúp từng bình có điện áp cân bằng tuyệt đối khi ghép bộ.",
+    desc: "Toàn bộ công đoạn sản xuất và kiểm tra chất lượng đồng bộ bằng Robot giúp từng bình có điện áp cân bằng đồng đều khi ghép bộ.",
     image: "/images/cuuhoi/trust-robot-line.jpg",
   },
 ];
@@ -152,7 +152,7 @@ export function WhyCuuHoiSection() {
           <div className="flex flex-1 flex-col justify-between p-5">
             <div>
               <div className="text-[11px] font-extrabold uppercase tracking-wider text-[#0B3B70]">
-                Hợp tác chiến lược độc quyền
+                Hợp tác chiến lược chính thức
               </div>
               <h3 className="mt-1 text-base font-extrabold text-navy">
                 Phylion (Tinh Hằng) chính thức vào Việt Nam

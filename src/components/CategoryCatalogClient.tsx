@@ -99,7 +99,7 @@ export function CategoryCatalogClient({
               }
               className="rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 focus:border-[#0B3B70] focus:outline-none"
             >
-              <option value="featured">Sắp xếp: Bán chạy nhất</option>
+              <option value="featured">Sắp xếp: Phổ biến</option>
               <option value="price-asc">Giá: Thấp đến cao</option>
               <option value="price-desc">Giá: Cao đến thấp</option>
             </select>

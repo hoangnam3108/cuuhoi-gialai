@@ -72,7 +72,7 @@ export const TESTIMONIALS: Testimonial[] = [
     rating: 5,
     productUsed: "Phân phối trọn bộ Passion & Phylion",
     quote:
-      "Khách vùng biển hay lo phồng bình trời nắng. Ắc quy Cửu Hội có giấy Đăng Kiểm rõ ràng, chính sách đổi phồng 7–10 tháng ăn đứt các dòng trôi nổi nên tư vấn khách chốt rất nhanh.",
+      "Khách vùng biển hay lo phồng bình trời nắng. Ắc quy Cửu Hội có giấy Đăng Kiểm rõ ràng, chính sách đổi phồng 7–10 tháng minh bạch nên tư vấn khách chốt rất nhanh.",
     bgTone: "bg-orange-50/80 border-orange-200/80",
   },
   {
